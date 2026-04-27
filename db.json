@@ -1,0 +1,33 @@
+{
+  "settings": {
+    "salonName": "Studio Marina Hair",
+    "phone": "11 96646-2521",
+    "googleReviewUrl": "https://g.page/r/CSmwQUgRrY4-EBM/review",
+    "instagram": "@hair.studio.marina",
+    "bannerUrl": "https://images.unsplash.com/photo-1522337660859-02fbefca4702?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+  },
+  "services": [
+    {
+      "id": "1",
+      "name": "Corte Feminino",
+      "price": 80,
+      "duration": 60,
+      "image": "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "2",
+      "name": "Escova Modeladora",
+      "price": 60,
+      "duration": 40,
+      "image": "https://images.unsplash.com/photo-1595476108010-b4d1f10d5e43?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "3",
+      "name": "Coloração Completa",
+      "price": 150,
+      "duration": 120,
+      "image": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=400&q=80"
+    }
+  ],
+  "appointments": []
+}

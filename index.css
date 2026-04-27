@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif:
+    "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times,
+    serif;
+
+  /* Editorial Aesthetic Colors */
+  --color-gold: #c5a059;
+  --color-gold-hover: #a68445;
+  --color-gold-light: #c5a05922;
+  --color-base-bg: #fdfcfb;
+  --color-surface: #faf8f5;
+  --color-base-text: #1a1a1a;
+  --color-muted: #8c857d;
+  --color-border-color: #e5e1da;
+
+  /* Override structural colors mappings */
+  --color-rose-50: var(--color-surface);
+  --color-rose-100: var(--color-border-color);
+  --color-rose-200: var(--color-gold-light);
+  --color-rose-300: var(--color-gold);
+  --color-rose-400: var(--color-gold);
+  --color-rose-500: var(--color-gold);
+  --color-rose-600: var(--color-gold);
+  --color-rose-700: var(--color-gold-hover);
+  --color-rose-900: var(--color-base-text);
+
+  --color-gray-50: var(--color-base-bg);
+  --color-gray-100: var(--color-border-color);
+  --color-gray-200: var(--color-border-color);
+  --color-gray-300: var(--color-muted);
+  --color-gray-400: var(--color-muted);
+  --color-gray-500: var(--color-muted);
+  --color-gray-600: var(--color-base-text);
+  --color-gray-700: var(--color-base-text);
+  --color-gray-800: var(--color-base-text);
+  --color-gray-900: var(--color-base-text);
+
+  /* Override border radius to match the design's sharp edges */
+  --radius-xl: 0.125rem;
+  --radius-2xl: 0.125rem;
+  --radius-lg: 0.125rem;
+  --radius-md: 0.125rem;
+  --radius-sm: 0.125rem;
+
+  /* Box shadow overrides */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md:
+    0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-xl:
+    0 20px 25px -5px rgba(197, 160, 89, 0.1),
+    0 10px 10px -5px rgba(197, 160, 89, 0.04);
+}
+
+@layer base {
+  body {
+    @apply bg-base-bg text-base-text font-sans;
+  }
+}
